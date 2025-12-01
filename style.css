@@ -1,0 +1,167 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+nav{
+    /* border: 2px solid; */
+    height: 50px;
+    width: 100%;
+    background-color: black;
+    color: white;
+    padding: 10;
+}
+
+.p5{
+    margin-left: 310px;
+    margin-top: -18px;
+}
+
+.p4{
+    margin-left: 220px;
+    margin-top: -18px;
+}
+
+.p3{
+    margin-left: 150px;
+    margin-top: -18px;
+}
+
+.p2{
+    margin-left: 80px;
+    margin-top: -18px;
+}
+
+.p1{
+    margin-left: 10px;
+}
+
+section{
+    /* border: 2px solid red; */
+    height: 500px;
+    width: 100%;
+    background-image: url(https://www.w3schools.com/w3images/chicago.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+    /* text-align: center; */
+}
+section h1{
+    margin-left: 700px;
+}
+
+section p{
+    margin-left: 600px;
+}
+
+h2{
+    text-align: center;
+}
+.love{
+    text-align: center;
+    font-style: italic;
+}
+
+
+.band-text {
+    width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 10px;
+}
+
+
+.member1 {
+    width: 200px;
+    margin-left: 200px;
+    margin-right: 20px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.member2 {
+    width: 200px;
+    margin-left: 600px;
+    margin-right: 20px;
+    margin-bottom: 20px;
+    margin-top: -300px;
+    text-align: center;
+}
+
+.member3 {
+    width: 200px;
+    margin-left: 1000px;
+    margin-right: 20px;
+    margin-bottom: 20px;
+    margin-top: -300px;
+    text-align: center;
+}
+
+
+.tour-box {
+    width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.place1 {
+    width: 200px;
+    margin-left: 10px;
+    margin-bottom: 20px;
+    text-align: center;
+    padding: 10px;
+}
+
+.place2 {
+    width: 200px;
+    margin-left: 600px;
+    margin-bottom: 20px;
+    margin-top:-400px;
+    text-align: center;
+    padding: 10px;
+}
+
+.place3{
+    width: 200px;
+    margin-left: 1100px;
+    margin-bottom: 20px;
+    margin-top:-420px;
+    text-align: center;
+    padding: 10px;
+}
+
+.note{
+    text-align: center;
+}
+
+button {
+    background-color: black;
+    color: white;
+    border: 1px solid black;
+    padding: 5px 10px;
+    margin-top: 10px;
+}
+
+
+.contact {
+    width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 20px;
+    padding: 10px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 300px;
+    padding: 5px;
+    margin-bottom: 10px;
+}
+
+.contact-form button {
+    width: 300px;
+    padding: 5px;
+}
